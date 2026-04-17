@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "updated": "2026-04-17",
+  "domains": {
+    "medical": [
+      {
+        "repo_id": "ziksy/medical-lora",
+        "description": "Clinical Q&A, drug dosing, symptom triage",
+        "keywords": [
+          "amoxicillin", "dosage", "sinus infection", "antibiotic",
+          "symptom", "diagnosis", "prescription", "drug interaction",
+          "fever", "blood pressure", "medical", "clinical", "patient"
+        ],
+        "base_models": ["Qwen/Qwen2.5-14B-Instruct"],
+        "ranks": {"Qwen/Qwen2.5-14B-Instruct": 16},
+        "size_mb": {"Qwen/Qwen2.5-14B-Instruct": 132},
+        "eval": {"base_avg": 6.1, "lora_avg": 7.3, "improvement": 1.2, "pass": true},
+        "license": "apache-2.0",
+        "language": "en",
+        "trust": "verified",
+        "updated": "2026-04-14",
+        "also_matches": []
+      }
+    ],
+    "aviation": [
+      {
+        "repo_id": "ziksy/aviation-lora",
+        "description": "FAA curriculum: METAR, navigation, regs, systems",
+        "keywords": [
+          "METAR", "TAF", "visibility", "ATC", "flight plan",
+          "instrument", "navigation", "aviation", "pilot", "aircraft",
+          "FAA", "airspace", "runway", "radar", "weather minimums"
+        ],
+        "base_models": ["Qwen/Qwen2.5-14B-Instruct"],
+        "ranks": {"Qwen/Qwen2.5-14B-Instruct": 32},
+        "size_mb": {"Qwen/Qwen2.5-14B-Instruct": 275},
+        "eval": {"base_avg": 4.6, "lora_avg": 8.1, "improvement": 3.5, "pass": true},
+        "license": "apache-2.0",
+        "language": "en",
+        "trust": "verified",
+        "updated": "2026-04-14",
+        "also_matches": ["weather", "navigation"]
+      }
+    ]
+  }
+}
