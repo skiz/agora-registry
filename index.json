@@ -91,7 +91,7 @@
     ],
     "dataset-templater-qwen35": [
       {
-        "repo_id": "your-hf-user/dataset-templater-qwen35-lora",
+        "repo_id": "ziksy/dataset-templater-qwen35-lora",
         "description": "Dataset templater LoRA for Qwen3.5-27B. Given a dataset's column names and a few sample rows, outputs a JSON template that produces QA training pairs, or refuses unusable shapes (embeddings/metadata/numeric telemetry). Trained on a 2000-example synthetic corpus with 27% hard negatives across varied shapes.",
         "keywords": [
           "dataset",
